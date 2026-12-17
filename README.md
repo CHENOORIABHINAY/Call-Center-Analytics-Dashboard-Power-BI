@@ -31,3 +31,18 @@ Image of your Call Center Trends Dashboard
 2. Open the Call Center Analytics.pbix file in Power BI Desktop.
 3. Connect to your data source, Call-Center-Dataset.xlsx.
 4. Explore the dashboards and reports.
+---
+
+## Project Maintainer
+
+**Maintained by:** CHENOORIABHINAY  
+**GitHub:** https://github.com/CHENOORIABHINAY
+
+### Project Information
+**Project:** Call Center Analytics Dashboard  
+**Tools:** Microsoft Power BI, Microsoft Excel
+
+### Original Project Source
+https://github.com/DataVisualizationExpert/Call-Center-Analytics-Dashboard-using-Power-BI
+
+*This project is based on the original source repository. Original authorship and attribution are retained. My contributions and customizations will be documented here.*
